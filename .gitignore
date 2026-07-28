@@ -1,0 +1,31 @@
+# Environment
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated vector database
+data/vector_store/
+
+# Unused or private documents
+data/excluded_documents/
+data/references/
+
+# Development files
+tests/
+debug_query.py
+test_embeddings.py
+test_rag_answer.py
+test_retriever_search.py
+
+# Generated evaluation files
+evaluation/test_queries.json
+evaluation/evaluation_results.json
+evaluation/evaluation_results.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
