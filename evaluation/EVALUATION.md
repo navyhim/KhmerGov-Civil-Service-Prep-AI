@@ -2,7 +2,7 @@
 
 ## Evaluation Method
 
-LearnWithMe Gov was manually tested using eight Khmer questions. The tests covered definition, explanation, list, comparison, paraphrase, responsibility, and out-of-scope questions.
+KhmerGov Civil Service Prep AI was manually tested using eight Khmer questions. The tests covered definition, explanation, follow-up question, comparison, paraphrase, and out-of-scope questions.
 
 Each result was checked based on:
 
