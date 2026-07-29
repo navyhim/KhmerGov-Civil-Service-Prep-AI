@@ -71,20 +71,20 @@ CHUNK_OVERLAP = 120
 # ---------------------------------------------------------
 
 # Number of final results normally returned by retrieval.
-DEFAULT_TOP_K = 5
+DEFAULT_TOP_K = 7
 
 # Minimum semantic relevance accepted after vector search.
 # This value should later be tuned with evaluation questions.
-MIN_RELEVANCE_SCORE = 0.25
+MIN_RELEVANCE_SCORE = 0.45
 
 # Ignore extremely short or unhelpful retrieved chunks.
-MIN_RETRIEVAL_CHARACTERS = 60
+MIN_RETRIEVAL_CHARACTERS = 100
 
 # Retrieve extra candidates before filtering and reranking.
 RETRIEVAL_CANDIDATE_MULTIPLIER = 4
 
 # Maximum amount of retrieved context passed to the LLM.
-MAX_CONTEXT_CHARACTERS = 6000
+MAX_CONTEXT_CHARACTERS = 9000
 
 
 # ---------------------------------------------------------
